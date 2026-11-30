@@ -434,13 +434,21 @@ h1 {
    ══════════════════════════════════════════════════════════════════════════════ */
 
 .work-body {
-  /* CODE HERE — 6.1a: the base. */
+  display: grid;
+  gap: var(--space-6);
+  align-items: start;
 }
 
-/* CODE HERE — 6.1b: the wide breakpoint. */
+@media(min-width: 60em){
+  .work-body{
+    grid-template-columns: minmax(0, 1fr) 18rem;
+  }
+}
 
 .work-list {
-  /* CODE HERE — 6.2 */
+  display: grid;
+  gap: var(--space-4);
+
 }
 
 .item {
@@ -449,7 +457,10 @@ h1 {
   border-radius: var(--radius-md);
   background: var(--color-surface);
 
-  /* CODE HERE — 6.3a */
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-4);
 }
 
 .item img {
@@ -457,11 +468,18 @@ h1 {
   max-width: 100%;
   border-radius: var(--radius-sm);
 
-  /* CODE HERE — 6.3b: keep its shape, do not let it stretch or squash. */
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  flex: none;
+ 
 }
 
 .item-body {
-  /* CODE HERE — 6.3c */
+  flex: 1 1 15rem;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
 }
 
 .item-body h3 {
@@ -477,7 +495,10 @@ h1 {
 .item-foot {
   font: 0.8rem/1.4 var(--font-mono);
 
-  /* CODE HERE — 6.4 */
+}
+
+.item-body .item-foot{
+  margin-block-start: auto;
 }
 
 .sidebar {
