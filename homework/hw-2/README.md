@@ -1,5 +1,9 @@
 # מטלת בית 2
 
+בתיקייה נמצא עמוד הנחיתה של סוכנות העיצוב Meridian, שנבנה מחדש בגישת mobile-first בעזרת Grid לפריסת האזורים ו-Flexbox לתוך הרכיבים.
+
+הוספתי לעמוד מקטע צוות משלי, שמסתדר לבד לפי רוחב המסך, ואפקט ריחוף עדין לכפתורים ולכרטיסים.
+
 <!--
   Written out by tools/publish.mjs as README.md at the root of every distributed folder.
   Placeholders: מטלת בית 2 homework/hw-2 {{DEADLINE}}
