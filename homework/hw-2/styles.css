@@ -644,4 +644,19 @@ h1 {
    already sets to zero. That is why nothing here needs `!important`.
    ══════════════════════════════════════════════════════════════════════════════ */
 
-/* CODE HERE — 9 {stretch} */
+/* Only transform and box-shadow move, so hovering never redoes the layout.
+   var(--duration) is already 0ms for readers who prefer reduced motion. */
+.button,
+.card,
+.member {
+  transition:
+    transform var(--duration) var(--ease),
+    box-shadow var(--duration) var(--ease);
+}
+
+.button:hover,
+.card:hover,
+.member:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px hsl(var(--hue-brand) 40% 13% / 0.15);
+}
