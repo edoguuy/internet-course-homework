@@ -557,7 +557,11 @@ h1 {
   background: var(--color-surface);
   color: var(--color-text-muted);
 
-  /* CODE HERE — 7.1 */
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
 }
 
 .footer-line {
@@ -569,7 +573,12 @@ h1 {
 .footer-links {
   font-size: 0.9rem;
 
-  /* CODE HERE — 7.2 */
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+
+
 }
 
 /* ══════════════════════════════════════════════════════════════════════════════
@@ -591,7 +600,32 @@ h1 {
    of design-quality.
    ══════════════════════════════════════════════════════════════════════════════ */
 
-/* CODE HERE — 8 {stretch} */
+.team-row{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: var(--space-4);
+
+}
+
+.member{
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.member h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.member p {
+  margin: 0;
+  color: var(--color-text-muted);
+}
 
 /* ══════════════════════════════════════════════════════════════════════════════
    9 — POLISH                                                           {stretch}
